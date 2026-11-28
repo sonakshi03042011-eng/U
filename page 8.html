@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head> 
+<link rel="preload" as="image" href="Y.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+
+<body>
+  <button onclick="window.location.replace('page 9.html')"; class="a">Next</button>
+  <style> 
+  @import url('https://fonts.googleapis.com/css2?family=Coiny&family=Fruktur:ital@0;1&display=swap');
+    body{background-image:url('Y.png');
+      background-size:cover;
+      background-attachment:fixed;
+      background-repeat:no-repeat;
+    }
+    .a{position:fixed;
+      top:90%;
+      left:40%;
+      width:25%;
+      height:7%;
+      background-color:#603719;
+      border-radius:20%;
+      border:none;
+      color:#FFE0A3;
+      font-family:'Coiny';
+      font-size:130%;
+      text-shadow:0 1px 2px;
+      box-shadow:10px 10px 10px;
+      animation:move 1s forwards;
+      animation-iteration-count:infinite;
+      animation-direction:alternate;
+    }
+    @keyframes move{
+      0{transform:translateY(0);}
+      25%{transform: translateX (5%);}
+      50%{transform:translateY(5%);}
+      75%{transform: translateX(-5%);}
+      100%{transform:translateY(-5%);}
+    }
+  </style>
+  
+</body>
+
+</html>

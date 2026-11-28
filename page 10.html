@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head> 
+<link rel="preload" as="image" href="1.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+
+<body> 
+<button onclick="window.location.replace('page 12.html')"; class="a"><img src='2.png' class="b"></button>
+  <style>
+
+    body{background-image:url('1.png');
+      background-size:cover;
+      background-attachment:fixed;
+      background-repeat:no-repeat;
+    }
+    .a{position: fixed;
+     width:0%;
+      height:0%;
+      right:-6%;
+    }
+    .b{position:fixed;
+      left:17%;
+      top:35%;
+      width:75%;
+      height:27%;
+      animation:move 4s forwards;
+      animation-iteration-count: infinite;
+      animation-direction:alternate;
+    }   
+    @keyframes move{
+      0{transform:translateY(0);}
+      25%{transform: translateX (5%);}
+      50%{transform:translateY(5%);}
+      75%{transform: translateX(-5%);}
+      100%{transform:translateY(-5%);}
+    }
+  </style>
+  
+</body>
+
+</html>

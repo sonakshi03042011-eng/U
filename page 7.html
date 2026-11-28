@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <link rel="preload" as="image" href="X.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+
+<body>
+  <img src="U.png" class="a">
+    <img src="21.jpg" class="c">
+  <img src="V.png" class="b">  <img src="T.png" class="e">
+  <button onclick="window.location.replace('page 6.html')"; class="d">Next</button>
+  <style> 
+  @import url('https://fonts.googleapis.com/css2?family=Chela+One&family=Coiny&family=Fruktur:ital@0;1&display=swap');
+    body{background-image:url('X.png');
+      background-size:cover;
+      background-attachment:fixed;
+      background-repeat:no-repeat;
+    }
+    .b{position:fixed;
+      top:57%;
+      left:10%; 
+      width:90%;
+      height:20%;
+      opacity:0;
+      animation:fade 2s forwards;
+      animation-delay:4s;
+    }
+    @keyframes fade{
+      from{opacity:0; }
+      to{opacity:1;}
+    }
+    .a{position:fixed;
+    top:-27%;
+      left:2%;
+      width:98%;
+      height:27%;
+      animation:move 2s forwards;
+      animation-delay:1s;
+    }
+    @keyframes move{
+      from{transform: translateY(0);}
+      to{transform:translateY(105%);}
+      
+    }
+    .c{position:fixed;
+      height:28%;
+      width:74%;
+      top:29%;
+      left:14%;
+     border-radius:2%;
+   border:4px solid#603719;
+ box-shadow:10px 10px 10px #684229;
+    }
+    .d{position:fixed;
+      top:80%;
+      left:38%;
+      background-color:#603719;
+      width:24%;
+      height:7%;
+      font-family:'Fruktur',Georgia;
+      font-size:120%;
+      opacity:0;
+      animation:move1 2s forwards;
+      animation-delay:6s;
+      box-shadow:10px 10px 10px;
+    }
+    @keyframes move1{
+      from{opacity:0;}
+      to{opacity:1;}
+    }
+    .e{position:fixed;
+      top:39%;
+      width:80%;
+      left:10%;
+      opacity:1;
+      animation:move2 2s forwards;
+      animation-delay:6s;
+    }
+    @keyframes move2{
+      from{opacity:1;}
+      to{opacity:0;}
+    }
+    }
+  </style>
+  
+</body>
+
+</html>
